@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796963018 source:c:\users\kjell\downloads\naivestringmatching\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
