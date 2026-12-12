@@ -1,22 +1,20 @@
 #include <string>
 using namespace std;
 
-// Algoritma iteratif: menghitung berapa kali pola P muncul di teks T
 int NaiveStringMatchingIter(string &T, string &P) {
     int n = T.length();
     int m = P.length();
     int total = 0;
 
-    int i = 0;
-    while (i + m <= n) {
+    
+    for (int i = 0; i + m <= n; i++) {
         int j = 0;
         while (j < m && T[i + j] == P[j]) {
-            j++;
+            j = j + 1;
         }
         if (j == m) {
-            total++;
+            total = total + 1;
         }
-        i++;
     }
     return total;
 }
